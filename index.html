@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RBS Whitenig - CREAMS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <div class="logo">
+            <span class="brand-name">ROYAL BEAUTY</span>
+            <span class="sub-brand">SKIN <span class="dot">N</span> BODY</span>
+        </div>
+        <div class="nav-icons">
+            <a href="#"><i class="fa-regular fa-user"></i></a>
+            <a href="#" class="cart-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+
+    <section class="category-header">
+        <h1>ROYAL AURA WHITENING CREAMS</h1>
+    </section>
+
+    <div class="controls-bar">
+        <button class="btn-control"><i class="fa-solid fa-sliders"></i> Filters</button>
+        <div class="sort-dropdown">
+            <select name="sort" id="sort">
+                <option value="featured">Featured</option>
+                <option value="low-high">Price: Low to High</option>
+                <option value="high-low">Price: High to Low</option>
+            </select>
+        </div>
+    </div>
+
+    <main class="products-container">
+        
+        <div class="product-card">
+            <div class="badge-discount">-15%</div>
+            <div class="product-img">
+                <img src="https://via.placeholder.com/250x250?text=Rice+Enzyme+Powder" alt="BNB Korean Rice Enzyme Powder">
+            </div>
+            <div class="product-info">
+                <h3 class="product-title">RBS Glowing Cream</h3>
+                <div class="rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="rating-text">(5.0) <span class="review-count">5 Reviews</span></span>
+                </div>
+                <div class="price-container">
+                    <span class="original-price">Rs.1299</span>
+                    <span class="discounted-price">Rs.899</span>
+                </div>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="badge-discount">-15%</div>
+            <div class="product-img">
+                <img src="https://via.placeholder.com/250x250?text=Rice+Facial+Kit" alt="Rice Extract Facial Kit">
+            </div>
+            <div class="product-info">
+                <h3 class="product-title">RBS Aura Whitening cream</h3>
+                <div class="rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="rating-text">(4.8) <span class="review-count">1646 Reviews</span></span>
+                </div>
+
+                <div class="price-container">
+                    <span class="original-price">Rs.3,999</span>
+                    <span class="discounted-price">Rs.2,599</span>
+                </div>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+        </div>
+
+    </main>
+
+    <a href="https://wa.me/yournumber" class="whatsapp-float" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
